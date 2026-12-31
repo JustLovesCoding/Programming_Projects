@@ -35,7 +35,7 @@ Before streaming file bytes, the sender transmits a packed 14-byte `FileHeader` 
 ### Build from source
 
 ```bash
-gcc -Wall -Wextra -o trans-F trans-F.c
+gcc -Wall -Wextra -o trans-F main.c
 ```
 
 ### Optional: Run from anywhere (Ubuntu/Linux)
